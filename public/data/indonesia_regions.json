@@ -1,0 +1,52 @@
+{
+  "provinces": [
+    { "id": 1, "name": "Kepulauan Riau" },
+    { "id": 2, "name": "DKI Jakarta" },
+    { "id": 3, "name": "Jawa Barat" },
+    { "id": 4, "name": "Bali" }
+  ],
+  "regencies": [
+    { "id": 1, "name": "Kota Batam", "province_id": 1 },
+    { "id": 2, "name": "Kota Tanjung Pinang", "province_id": 1 },
+    { "id": 3, "name": "Jakarta Selatan", "province_id": 2 },
+    { "id": 4, "name": "Jakarta Barat", "province_id": 2 },
+    { "id": 5, "name": "Jakarta Pusat", "province_id": 2 },
+    { "id": 6, "name": "Kota Bandung", "province_id": 3 },
+    { "id": 7, "name": "Kota Bekasi", "province_id": 3 },
+    { "id": 8, "name": "Kabupaten Bandung", "province_id": 3 },
+    { "id": 9, "name": "Kota Denpasar", "province_id": 4 },
+    { "id": 10, "name": "Badung", "province_id": 4 }
+  ],
+  "districts": [
+    { "id": 1, "name": "Batam Kota", "regency_id": 1 },
+    { "id": 2, "name": "Batu Ampar", "regency_id": 1 },
+    { "id": 3, "name": "Belakang Padang", "regency_id": 1 },
+    { "id": 4, "name": "Bukit Bestari", "regency_id": 2 },
+    { "id": 5, "name": "Tanjung Pinang Barat", "regency_id": 2 },
+    { "id": 6, "name": "Tanjung Pinang Kota", "regency_id": 2 },
+    { "id": 7, "name": "Kebayoran Baru", "regency_id": 3 },
+    { "id": 8, "name": "Kebayoran Lama", "regency_id": 3 },
+    { "id": 9, "name": "Cilandak", "regency_id": 3 },
+    { "id": 10, "name": "Kebon Jeruk", "regency_id": 4 },
+    { "id": 11, "name": "Tamansari", "regency_id": 4 },
+    { "id": 12, "name": "Grogol Petamburan", "regency_id": 4 },
+    { "id": 13, "name": "Menteng", "regency_id": 5 },
+    { "id": 14, "name": "Tanah Abang", "regency_id": 5 },
+    { "id": 15, "name": "Gambir", "regency_id": 5 },
+    { "id": 16, "name": "Coblong", "regency_id": 6 },
+    { "id": 17, "name": "Bandung Wetan", "regency_id": 6 },
+    { "id": 18, "name": "Sumur Bandung", "regency_id": 6 },
+    { "id": 19, "name": "Bekasi Barat", "regency_id": 7 },
+    { "id": 20, "name": "Bekasi Timur", "regency_id": 7 },
+    { "id": 21, "name": "Bekasi Selatan", "regency_id": 7 },
+    { "id": 22, "name": "Baleendah", "regency_id": 8 },
+    { "id": 23, "name": "Cicalengka", "regency_id": 8 },
+    { "id": 24, "name": "Cileunyi", "regency_id": 8 },
+    { "id": 25, "name": "Denpasar Selatan", "regency_id": 9 },
+    { "id": 26, "name": "Denpasar Barat", "regency_id": 9 },
+    { "id": 27, "name": "Denpasar Utara", "regency_id": 9 },
+    { "id": 28, "name": "Kuta", "regency_id": 10 },
+    { "id": 29, "name": "Kuta Selatan", "regency_id": 10 },
+    { "id": 30, "name": "Kuta Utara", "regency_id": 10 }
+  ]
+}
